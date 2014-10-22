@@ -1,0 +1,69 @@
+Welcome to the Product Hunt Hackathon!
+
+This wiki should become one of your main resources of information you might need.
+
+
+## The official Product Hunt API 
+
+The Product Hunt API is a "as simple as possible" restful API. We embed objects if they contextually make sense to be sent together.
+
+You will find examples of requests and responses in the [API Docs](https://api.producthunt.com/v1/docs). 
+
+#### Usecase:
+
+Pretty much everything. It's ideal for deep integrations into product hunt's platform.
+
+#### Links
+
+* Docs: https://api.producthunt.com/v1/docs
+* Issues: http://github.com/producthunt/producthunt-api/issues
+
+## Pusher's Realtime API
+
+Our friends at [Pusher](http://pusher.com) build an awesome Product Hunt channel you can subscribe to using their SDKs. You can then bind to new events - eg new posts - and then simply interact with them.
+
+#### Usecase:
+
+To show new content automatically in your frontend (eg an extension or a widget). Btw technically they still pull new updates from our site every few minutes. 
+
+#### Links
+
+* Docs: http://pusher.com/tutorials/product-hunt
+* Issues: https://github.com/pusher/pusher-realtime-producthunt
+
+## Zapier Product Hunt Trigger
+
+Zapier offers an awesome trigger for product hunt. We use it to drive our awesome [slack integration](http://cl.ly/image/180q3i1O3G36/Image%202014-10-22%20at%202.49.52%20pm.png) 
+
+#### Usecase
+
+* Post to twitter/slack/facebook/blog when a new posts get submitted.
+* Start a cronjob when new post gets submitted
+* Create a new ticket in your startup-lead-gen CRM of your investor
+
+#### Links
+
+* Infos: https://zapier.com/zapbook/product-hunt/
+
+## CSV Export 
+
+There is no point to spend two days scraping our API if you want data for calculations. Let's speed up things. Here is all our data. Go get it
+
+#### Usecase
+
+* Data-science
+* Warming up your local database for your hack to be able to show already content
+* Implement missing API features through an own server locally
+* Machine Learning
+* Using excel but calling it data science
+
+#### Links
+
+* Export: TBA
+
+
+### FYI: No write access via the APIs
+
+Please understand that no API will provide write access for applications unless they are whitelisted. Please **do not expect** this whitelisting to happen during the time of the Hackathon. Please adjust your product ideas accordingly if needed.
+
+
