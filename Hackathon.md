@@ -2,6 +2,14 @@ Welcome to the Product Hunt Hackathon!
 
 This wiki should become one of your main resources of information you might need.
 
+#### Timeline
+
+TBA
+  
+#### Communication
+
+The best way to stay in contact with other hackathon participants is by using our [facebook group](https://www.facebook.com/groups/producthunt/), the twitter [hash tag](TBA) or the official [global hackathon slack chat](TBA)
+
 
 #### APIs
 
