@@ -3,7 +3,7 @@ Welcome to the Product Hunt Hackathon!
 This wiki should become one of your main resources of information you might need.
 
 
-## The official Product Hunt API 
+# The official Product Hunt API 
 
 The Product Hunt API is a "as simple as possible" restful API. We embed objects if they contextually make sense to be sent together.
 
@@ -13,11 +13,17 @@ You will find examples of requests and responses in the [API Docs](https://api.p
 
 Pretty much everything. It's ideal for deep integrations into product hunt's platform.
 
+#### We only officially support this official API
+
+Please understand that we cannot make promises the short or long-term reliability of third party apis. We added their own support links to all of them.
+
 #### Links
 
 * Docs: https://api.producthunt.com/v1/docs
 * Issues: http://github.com/producthunt/producthunt-api/issues
 
+
+# Alternate APIs 
 ## Pusher's Realtime API
 
 Our friends at [Pusher](http://pusher.com) build an awesome Product Hunt channel you can subscribe to using their SDKs. You can then bind to new events - eg new posts - and then simply interact with them.
