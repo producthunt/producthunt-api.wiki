@@ -1,4 +1,3 @@
-
 # The official Product Hunt API 
 
 ![:kitty:](http://weave-app.s3.amazonaws.com/tags/logos/000/042/612/original/glasshole-kitty-small.png?1407713073)
@@ -9,7 +8,7 @@ You will find examples of requests and responses in the [API Docs](https://api.p
 
 #### Usecase:
 
-Pretty much everything. It's ideal for deep integrations into product hunt's platform.
+Pretty much everything. It's ideal for deep integrations into product hunt's platform. Also we can promise to support this API even after the Hackathon, Partner integrations might disappear at any time without warning.
 
 #### We only officially support this official API
 
@@ -71,6 +70,38 @@ There is no point to spend two days scraping our API if you want data for calcul
 #### Links
 
 * Export: TBA
+
+
+## Algolia Search API
+
+![Algolia](http://media.marketwire.com/attachments/201410/280279_Algolia_logo_bg-white.jpg)
+
+You might have seen our awesome realtime search on www.producthunt.com. This is done w/ www.algolia.com. 
+
+Together with them we decided to release a special API Key to request the same DB directly from your tool.
+
+Use these API Keys:
+
+```
+APPLICATION ID: 0H4SMABBSG
+SEARCH-ONLY API KEY: 9670d2d619b9d07859448d7628eea5f3
+```
+
+#### Usecases
+
+* Blazing fast search for users, posts, taglines
+* eg in an extension, app or anywhere you come up with
+
+#### Note
+
+If you want to simply search for existing product submission of a specific url i would recommend you to use the [official API](https://api.producthunt.com/v1/docs) . eg via `/v1/posts?search[url]=http://www.awesome.io`
+
+This is a better way to find reliably the correct post submission for an url.
+ 
+#### Links
+
+* Docs: https://www.algolia.com/doc
+* Support: https://www.algolia.com/support
 
 
 ### FYI: No write access via the APIs
