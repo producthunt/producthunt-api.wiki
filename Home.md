@@ -1,1 +1,1 @@
-Welcome to the producthunt-api wiki!
+Welcome to the Product Hunt API's wiki! If you're looking for general documentation, check out https://api.producthunt.com/v1/docs.
