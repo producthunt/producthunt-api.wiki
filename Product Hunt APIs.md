@@ -2,17 +2,17 @@
 
 ![:kitty:](http://weave-app.s3.amazonaws.com/tags/logos/000/042/612/original/glasshole-kitty-small.png?1407713073)
 
-The Product Hunt API is a "as simple as possible" restful API. We embed objects if they contextually make sense to be sent together.
+The Product Hunt API is an "as simple as possible" RESTful API. We embed objects if they contextually make sense to be sent together.
 
 You will find examples of requests and responses in the [API Docs](https://api.producthunt.com/v1/docs). 
 
-#### Usecase:
+#### Use case:
 
-Pretty much everything. It's ideal for deep integrations into product hunt's platform. Also we can promise to support this API even after the Hackathon, Partner integrations might disappear at any time without warning.
+Just about anything! It's ideal for deep integrations into Product Hunt's platform. While we can promise to support this API even after the Hackathon, Partner integrations might disappear at any time without warning.
 
 #### We only officially support this official API
 
-Please understand that we cannot make promises the short or long-term reliability of third party apis. We added their own support links to all of them.
+Please understand that we cannot make promises the short or long-term reliability of third party APIs. We added their own support links to all of them.
 
 #### Links
 
