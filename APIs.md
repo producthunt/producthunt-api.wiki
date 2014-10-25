@@ -40,7 +40,7 @@ There is no point to spend two days scraping our API if you want data for calcul
 
 #### Links
 
-* Export: TBA
+* Export: https://s3-us-west-2.amazonaws.com/ph-hackathon/csv-export/ph-export--2014-10-25_12-25-21.tar.gz
 * Support: ping [@andreasklinger](http://twitter.com/andreasklinger) and [@producthunt](http://twitter.com/producthunt) 
 
 ***
