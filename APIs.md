@@ -58,6 +58,7 @@ Use these API Keys:
 ```
 APPLICATION ID: 0H4SMABBSG
 SEARCH-ONLY API KEY: 9670d2d619b9d07859448d7628eea5f3
+INDEX NAME: Post_production
 ```
 
 #### Usecases
