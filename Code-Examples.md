@@ -26,6 +26,8 @@ Feel free to add yours to this list after [the hackathon](https://github.com/pro
 ### Android
 * Hunter2 an in-official android client for Product Hunt by @qrazhan
   * https://github.com/qrazhan/hunter2 
+* Jager, an unofficial client for Product Hunt by @jaspervanriet
+  * https://github.com/JaspervanRiet/Jager
 
 ### Other
 * Alfred Product Hunt Workflow by @loris
