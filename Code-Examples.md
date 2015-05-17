@@ -14,6 +14,8 @@ Feel free to add yours to this list after [the hackathon](https://github.com/pro
   * https://github.com/TosinAF/thenews 
 * An in-official potentially trademark infringing (still awesome) opensource Product Hunt iOS App by @sapanbhuta 
   * https://github.com/sapanbhuta/ProductHunt 
+* Wrapper around the ProductHunt API by @raulriera 
+  * https://github.com/raulriera/HuntingKit
 
 ### Node 
 * Pusher's Realtime API for Product Hunt by @robhawkes and @mdpye
