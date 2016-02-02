@@ -1,6 +1,6 @@
 # The official Product Hunt API 
 
-![:kitty:](http://weave-app.s3.amazonaws.com/tags/logos/000/042/612/original/glasshole-kitty-small.png?1407713073)
+![:kitty:](http://i.imgur.com/dtAr7wC.png)
 
 The Product Hunt API is an "as simple as possible" RESTful API. We embed objects if they contextually make sense to be sent together.
 
