@@ -61,6 +61,16 @@ SEARCH-ONLY API KEY: 9670d2d619b9d07859448d7628eea5f3
 INDEX NAME: Post_production
 ```
 
+Sample call:
+```
+HttpGet:
+https://0h4smabbsg-dsn.algolia.net/1/indexes/Post_production?query=whatsapp
+
+headers:
+X-Algolia-API-Key : 9670d2d619b9d07859448d7628eea5f3
+X-Algolia-Application-Id : 0H4SMABBSG
+```
+
 #### Usecases
 
 * Blazing fast search for users, posts, taglines
