@@ -24,27 +24,6 @@ Please understand that we cannot make promises the short or long-term reliabilit
 
 # Alternate APIs 
 
-## CSV Export 
-
-![csv](http://codeatomic.com/wp-content/uploads/2013/05/CSV-Export-Import-Logo.jpg)
-
-There is no point to spend two days scraping our API if you want data for calculations. Let's speed up things. Here is all our data. Go get it
-
-#### Usecase
-
-* Data-science
-* Warming up your local database for your hack to be able to show already content
-* Implement missing API features through an own server locally
-* Machine Learning
-* Using excel but calling it data science
-
-#### Links
-
-* Export: *Outdated & Removed*
-* Ping [@andreasklinger](http://twitter.com/andreasklinger) and [@producthunt](http://twitter.com/producthunt) for a new version
-
-***
-
 ## Algolia Search API
 
 ![Algolia](http://media.marketwire.com/attachments/201410/280279_Algolia_logo_bg-white.jpg)
