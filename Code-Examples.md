@@ -12,8 +12,6 @@ Feel free to add yours to this list after [the hackathon](https://github.com/pro
 ### iOS: 
 * iOS Client for theNews.im by @TosinAF
   * https://github.com/TosinAF/thenews 
-* An in-official potentially trademark infringing (still awesome) opensource Product Hunt iOS App by @sapanbhuta 
-  * https://github.com/sapanbhuta/ProductHunt 
 * Wrapper around the ProductHunt API by @raulriera 
   * https://github.com/raulriera/HuntingKit
 
