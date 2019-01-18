@@ -32,5 +32,3 @@ Feel free to add yours to this list after [the hackathon](https://github.com/pro
 ### Other
 * Alfred Product Hunt Workflow by @loris
   * https://github.com/loris/alfred-producthunt-workflow  
-* A mobile web app by @bramgg
-   * https://github.com/bramgg/ph
