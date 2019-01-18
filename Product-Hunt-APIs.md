@@ -81,7 +81,6 @@ To show new content automatically in your frontend (eg an extension or a widget)
 
 #### Links
 
-* Docs: http://pusher.com/tutorials/product-hunt
 * Issues: https://github.com/pusher/pusher-realtime-producthunt
 
 ***
