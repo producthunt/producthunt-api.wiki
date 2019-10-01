@@ -22,8 +22,7 @@ Please understand that we cannot make promises the short or long-term reliabilit
 
 #### Third-party API client & SDK
 
-- Bearer.sh API Client for NodeJS, Ruby, Python, and PHP - works with the OAuth2 & GraphQL Product Hunt API.
-https://www.bearer.sh/integrations/67/product-hunt-api
+- Bearer.sh API Client for NodeJS, Ruby, Python, and PHP - works with the OAuth2 & GraphQL Product Hunt API: https://www.bearer.sh/integrations/67/product-hunt-api
 
 
 ***
