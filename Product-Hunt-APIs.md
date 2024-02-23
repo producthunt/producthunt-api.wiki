@@ -20,11 +20,6 @@ Please understand that we cannot make promises the short or long-term reliabilit
 * Issues: http://github.com/producthunt/producthunt-api/issues
 
 
-#### Third-party API client & SDK
-
-- Bearer.sh API Client for NodeJS, Ruby, Python, and PHP - works with the OAuth2 & GraphQL Product Hunt API: https://www.bearer.sh/integrations/67/product-hunt-api
-
-
 ***
 
 
@@ -56,7 +51,7 @@ X-Algolia-API-Key : 9670d2d619b9d07859448d7628eea5f3
 X-Algolia-Application-Id : 0H4SMABBSG
 ```
 
-#### Usecases
+#### Use Cases
 
 * Blazing fast search for users, posts, taglines
 * eg in an extension, app or anywhere you come up with
@@ -81,7 +76,7 @@ This is a better way to find reliably the correct post submission for an url.
 
 Our friends at [Pusher](http://pusher.com) build an awesome Product Hunt channel you can subscribe to using their SDKs. You can then bind to new events - eg new posts - and then simply interact with them.
 
-#### Usecase:
+#### Use Case:
 
 To show new content automatically in your frontend (eg an extension or a widget). Btw technically they still pull new updates from our site every few minutes. So it's not real-realtime but at least you don't have to worry about polling or sending information to the browser.
 
@@ -93,19 +88,17 @@ To show new content automatically in your frontend (eg an extension or a widget)
 
 ## Zapier's API Triggers
 
-![zapier](http://blog.madmimi.com/files/2014/01/zapier-logo.png)
-
 Zapier offers an awesome trigger for product hunt. We use it to drive our awesome [slack integration](http://cl.ly/image/180q3i1O3G36/Image%202014-10-22%20at%202.49.52%20pm.png) 
 
-#### Usecase
+#### Use Case
 
-* Post to twitter/slack/facebook/blog when a new posts get submitted.
+* Post to x/slack/facebook/blog when a new posts get submitted.
 * Start a cronjob when new post gets submitted
 * Create a new ticket in your startup-lead-gen CRM of your investor
 
 #### Links
 
-* Infos: https://zapier.com/zapbook/product-hunt/
+* Info: https://zapier.com/apps/product-hunt/integrations
 
 ***
 
